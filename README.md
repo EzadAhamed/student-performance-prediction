@@ -1,17 +1,33 @@
-# Student Performance Prediction
+# 🎓 Student Performance Prediction
 
-## Project Goal
+Predict students' math scores using Machine Learning.
 
-Predict a student's math score using machine learning.
+## Features
 
-## Tools
+- Random Forest Regressor
+- OneHotEncoder
+- ColumnTransformer
+- Pipeline
+- GridSearchCV
+- Streamlit App
+
+## Technologies
 
 - Python
 - Pandas
-- NumPy
 - Scikit-learn
 - Streamlit
+- Joblib
 
-## Status
+## Dataset
 
-🚧 In Progress
+Students Performance Dataset
+
+## Run
+
+```bash
+pip install -r requirements.txt
+
+streamlit run app.py
+```
+
